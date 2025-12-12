@@ -1,0 +1,13 @@
+Timestamp,Host,Service,EventType,Severity,Message,BytesOut
+2024-01-02T10:00:00Z,sec-gateway-1,VPN,LOGIN_FAIL,high,Multiple failed logins for user anita,0
+2024-01-02T10:05:00Z,sec-gateway-1,VPN,LOGIN_SUCCESS,low,User anita established VPN session,1200
+2024-01-02T10:06:30Z,mail-border-2,SMTP,MALWARE_DETECTED,critical,Attachment blocked by AV signature,0
+2024-01-02T10:10:00Z,db-core-5,DB,ACCESS_DENIED,medium,Service account denied admin table scan,0
+2024-01-02T10:12:10Z,sec-gateway-1,VPN,LOGIN_FAIL,high,Multiple failed logins for user anita,0
+2024-01-02T10:12:30Z,sec-gateway-1,VPN,LOGIN_FAIL,high,Multiple failed logins for user anita,0
+2024-01-02T10:13:00Z,sec-gateway-1,VPN,LOGIN_FAIL,high,Multiple failed logins for user anita,0
+2024-01-02T10:14:00Z,sec-gateway-1,VPN,ACCOUNT_LOCK,critical,Vpn user anita account locked after 5 attempts,0
+2024-01-02T10:20:00Z,app-edge-3,APP_API,ANOMALOUS_TRAFFIC,medium,Traffic spike detected vs baseline,85760000
+2024-01-02T10:25:00Z,proxy-west,HTTP,DATA_EXFIL,critical,Suspect upload to unknown domain,12560000
+2024-01-02T10:30:00Z,proxy-west,HTTP,DATA_EXFIL,critical,Retry upload to unknown domain,15670000
+2024-01-02T10:31:00Z,proxy-west,HTTP,DATA_EXFIL,critical,Large post to unknown domain,18900000
